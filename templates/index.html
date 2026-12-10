@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#10291f">
+<title>Christmas Clicker 🎄</title>
+<link rel="stylesheet" href="/static/css/style.css">
+</head>
+<body>
+<header>
+    <div class="brand">🎄 CHRISTMAS <span>CLICKER</span></div>
+    <div class="year">❄️ WINTER 2026 ❄️</div>
+</header>
+
+<nav class="main-nav">
+    <button class="nav-btn active" data-tab="game">🎅 O‘YIN</button>
+    <button class="nav-btn" data-tab="profile">👤 PROFIL</button>
+    <button class="nav-btn" data-tab="chat">🌍 CHAT</button>
+    <button class="nav-btn" data-tab="top">🏆 TOP</button>
+</nav>
+
+<main>
+<section class="tab-panel active" id="game">
+    <section class="hero">
+        <div class="eyebrow">✨ MAGIC OF CHRISTMAS ✨</div>
+    <div class="newyear-countdown">
+        <span>🎆 2027 GACHA QOLGAN VAQT</span>
+        <strong id="countdown">00 kun 00:00:00</strong>
+    </div>
+        <h1>YANGI YIL<br><span>MO‘JIZASI</span></h1>
+        <p>Santa bilan birga yulduzlar yig‘ing!</p>
+
+        <div class="balance-card">
+            <div class="balance-label">⭐ SIZNING YULDUZLARINGIZ</div>
+            <div class="balance" id="balance">0</div>
+            <div class="balance-bottom">VIRTUAL STARS</div>
+        </div>
+
+        <div class="santa-area">
+            <div class="glow"></div>
+            <div class="santa" id="santa" role="button" tabindex="0"><img src="/static/images/santa_3d.png" alt="3D Santa" draggable="false"></div>
+            <div class="sparkle">✨</div>
+            <div class="snowflake">❄️</div>
+        </div>
+
+        <button class="click-button" id="clickBtn">⭐ SANTA'NI BOS!</button>
+        <div class="hint">Har bir bosish = +1 yulduz</div>
+    <div class="level-card">
+        <div class="level-heading">
+            <strong id="levelName">❄️ QOR ODAMI · LEVEL 1</strong>
+            <span id="levelCount">0 / 50</span>
+        </div>
+        <div class="level-track"><div id="levelProgress"></div></div>
+        <div class="combo-label" id="comboLabel">⚡ COMBO: 0</div>
+    </div>
+
+        <div class="stats">
+            <div class="stat"><span>🎯</span><strong id="clicks">0</strong><small>BOSISHLAR</small></div>
+            <div class="stat"><span>🎁</span><strong>+10</strong><small>SOVG‘A</small></div>
+        </div>
+
+        <section class="gift-card">
+            <div class="gift-icon"><img src="/static/images/gift_3d.png" alt="3D sovg‘a"></div>
+            <div class="gift-info"><strong>MAXSUS SOVG‘A</strong><small>Har 60 soniyada +10 yulduz</small></div>
+            <button id="giftBtn">OLISH</button>
+        </section>
+    </section>
+</section>
+
+<section class="tab-panel" id="profile">
+    <div class="panel-card">
+        <div class="panel-title">👤 O‘YINCHI PROFILI</div>
+        <div class="avatar">🎅</div>
+        <h2 id="profileName">Santa</h2>
+        <div class="edit-name">
+            <input id="nameInput" maxlength="20" placeholder="Nickname kiriting">
+            <button id="saveName">SAQLASH</button>
+        </div>
+        <div class="profile-grid">
+            <div class="profile-stat"><small>⭐ BALANS</small><strong id="profileBalance">0</strong></div>
+            <div class="profile-stat"><small>🎯 BOSISHLAR</small><strong id="profileClicks">0</strong></div>
+            <div class="profile-stat"><small>🏆 O‘RIN</small><strong id="profileRank">-</strong></div>
+            <div class="profile-stat"><small>🌍 O‘YINCHILAR</small><strong id="profilePlayers">0</strong></div>
+        </div>
+    </div>
+    <div class="panel-card">
+        <div class="panel-title">🎁 BONUS MARKAZI</div>
+        <div class="bonus-row">
+            <div><strong>☀️ KUNLIK BONUS</strong><small>Har kuni +20 yulduz</small></div>
+            <button id="dailyBtn">OLISH</button>
+        </div>
+        <div class="bonus-row">
+            <div><strong>🎄 HAFTALIK DROP</strong><small>Har hafta +100 yulduz</small></div>
+            <button id="weeklyBtn">OLISH</button>
+        </div>
+    </div>
+</section>
+
+<section class="tab-panel" id="chat">
+    <div class="panel-card">
+        <div class="panel-title">🌍 GLOBAL CHAT <span class="online-dot">● LIVE</span></div>
+        <div class="chat-note">Barcha Christmas Clicker o‘yinchilari shu yerda!</div>
+        <div id="chatMessages" class="chat-messages">
+            <div class="empty-chat">❄️ Chat yuklanmoqda...</div>
+        </div>
+        <form id="chatForm" class="chat-form">
+            <input id="chatInput" maxlength="200" placeholder="Xabar yozing..." autocomplete="off">
+            <button type="submit">➤</button>
+        </form>
+        <small class="chat-hint">Maksimum 200 belgi. Spam va haqorat taqiqlanadi.</small>
+    </div>
+</section>
+
+<section class="tab-panel" id="top">
+    <div class="panel-card">
+        <div class="panel-title">🏆 GLOBAL TOP-10</div>
+        <div id="leaderboard" class="leaderboard">Reyting yuklanmoqda...</div>
+    </div>
+</section>
+</main>
+
+<footer>🎄 CHRISTMAS CLICKER · VIRTUAL STARS 🎄</footer>
+<div id="toast" class="toast"></div>
+<script src="/static/js/app.js?v=eventtimerfix1"></script>
+</body>
+</html>
